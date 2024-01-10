@@ -8,7 +8,7 @@ After installation you may
 You can then call the following command to configure an environment called `mlenv`.
 
 
-# run on terminal
+run on terminal
 ```
 conda env create -f environment.yml
 ```
