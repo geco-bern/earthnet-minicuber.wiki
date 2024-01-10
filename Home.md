@@ -15,6 +15,6 @@ conda env create -f environment.yml
 To activate this environment call:
 
 ```
-# run on terminal
+
 conda activate mc
 ```
