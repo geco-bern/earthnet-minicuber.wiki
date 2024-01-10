@@ -5,11 +5,10 @@ For MacOS: https://docs.conda.io/projects/conda/en/latest/user-guide/install/mac
 After installation you may
  use the file provided in this repo (which can be found here: [environment.yml](https://github.com/geco-bern/earthnet-minicuber/blob/main/environment.yml) as your conda environment.
 
-You can then call the following command to configure an environment called `mlenv`.
+You can then call the following command in the terminal to configure an environment called `mlenv`.
 
 
 ``` 
-# run on terminal
 conda env create -f environment.yml
 ```
 
